@@ -38,4 +38,10 @@ This project was developed to practice React concepts such as components, props,
 
 ---
 
-**Developed by:Mohanapriya G S
+## Developed by
+
+Mohanapriya G S
+
+## Project Screenshot
+
+![Project Screenshot](./public/todo-screenshot.png.png)

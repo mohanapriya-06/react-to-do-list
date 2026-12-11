@@ -44,4 +44,4 @@ Mohanapriya G S
 
 ## Project Screenshot
 
-![Project Screenshot](./todo-screenshot.png.png)
+![Project Screenshot](./public/todo-screenshot.png.png)
